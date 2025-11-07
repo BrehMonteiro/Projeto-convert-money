@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Roboto:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+  <title>DevClub - ConvertMoney</title>
+</head>
+
+<body>
+  <!-- Logo -->
+  <img class="logo" src="./assets/logo.gif" alt="logo-devclub-convert-money" />
+
+  <main>
+    <!-- Seleção de moedas -->
+    <label>
+      Converter <b>de</b>
+      <select>
+        <option>R$ Real Brasileiro</option>
+      </select>
+    </label>
+
+    <label>
+      Converter <b>para</b>
+      <select class="currency-select">
+        <option value="dolar">US$ Dólar Americano</option>
+        <option value="euro">€ Euro</option>
+      </select>
+    </label>
+
+    <!-- Campo de valor -->
+    <label>
+      Valor
+      <input
+        class="input-currency"
+        type="number"
+        placeholder="Digite o valor em reais"
+      />
+    </label>
+
+    <!-- Botão -->
+    <button class="convert-button">Converter</button>
+
+    <!-- Área de exibição -->
+    <section>
+      <!-- Moeda de origem -->
+      <div class="currency-box">
+        <img
+          class="currency-img-from"
+          src="./assets/real.png"
+          alt="Moeda Real"
+        />
+        <p class="currency">Real</p>
+        <p class="currency-value-to-convert">R$ 0,00</p>
+      </div>
+
+      <img class="arrow-img" src="./assets/arrow.png" alt="seta" />
+
+      <!-- Moeda convertida -->
+      <div class="currency-box">
+        <img
+          class="currency-img"
+          src="./assets/dolar.png"
+          alt="Moeda convertida"
+        />
+        <p class="currency-name">Dólar Americano</p>
+        <p class="currency-value">$ 0,00</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Script no final -->
+  <script src="./scripts.js"></script>
+</body>
+</html>
